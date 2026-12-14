@@ -11,7 +11,7 @@ The loop: **make a short, measure it, fix what the numbers say, measure again.**
 
 [![Ship of Theseus sample](examples/ship-of-theseus/contact-sheet.jpg)](examples/ship-of-theseus/ship-of-theseus-sample.mp4)
 
-*Sample made with these skills: a 58.5 s "Ship of Theseus" short ([watch the 720x1280 file](examples/ship-of-theseus/ship-of-theseus-sample.mp4), 16 MB). Script, shot plan and its check report are in [`examples/ship-of-theseus/`](examples/ship-of-theseus/).*
+*Sample made with these skills: a 58.5 s "Ship of Theseus" short ([1080x1920, 37 MB](examples/ship-of-theseus/ship-of-theseus-1080p.mp4) or the [lighter 720x1280 file](examples/ship-of-theseus/ship-of-theseus-sample.mp4), 16 MB; [16 frames](examples/ship-of-theseus/frames/)). Script, shot plan and its check report are in [`examples/ship-of-theseus/`](examples/ship-of-theseus/).*
 
 ## Contents
 
@@ -20,7 +20,7 @@ skills/
   cartoon-3d-short/        the maker skill (SKILL.md, templates/: world, characters, ink, lens, grade, audio, QA scripts)
   check-animation/         the checker skill (SKILL.md, scripts/, references/: reference profiles + analyses)
 examples/
-  ship-of-theseus/         script, shot plan, check report, contact sheet, sample video
+  ship-of-theseus/         script, shot plan, check report, contact sheet, 16 frames, sample videos (1080p and 720p)
 docs/
   WORKFLOW.md              the end-to-end routine, including the pitfalls hit while making the sample
 requirements.txt           Python packages for the checker
