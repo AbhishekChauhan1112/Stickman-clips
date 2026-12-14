@@ -107,9 +107,9 @@ References' own band: camera moving 93-100 %, sharpness 1,017-2,604. Full v12 re
 
 More in [`docs/WORKFLOW.md`](docs/WORKFLOW.md).
 
-## Credits and licences
+## Licences and credits
 
 - `skills/cartoon-3d-short` is based on the free **Claude Animated Shorts** skill by Mr omi, <https://github.com/mromidev/claude-animated-shorts> (MIT, see [`skills/cartoon-3d-short/LICENSE`](skills/cartoon-3d-short/LICENSE)). Its reference frames and contact sheets (frames from third-party shorts) are left out of this repository; see [`skills/cartoon-3d-short/references/README.md`](skills/cartoon-3d-short/references/README.md).
 - `skills/check-animation` measures with the same kinds of metrics as an earlier research on ten Shorts; it ships measured profiles (numbers only) and written analyses of nine reference videos, not their frames.
-- The original parts of this repository (the checker skill, the example, the docs) have no licence file yet.
+- The original parts of this repository (the `check-animation` skill, the docs, the example script and report) are MIT-licensed, see [`LICENSE`](LICENSE). The example media (video, frames) are CC BY 4.0, see [`LICENSE-MEDIA.md`](LICENSE-MEDIA.md). A summary of every licence is in [`NOTICE.md`](NOTICE.md).
 - Story facts in the sample: Plutarch (*Life of Theseus*), Plato (*Phaedo*), Hobbes (*De Corpore*). Sound is synthesized in code; the sample's voice is generated with ElevenLabs.
