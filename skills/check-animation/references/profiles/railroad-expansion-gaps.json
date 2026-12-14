@@ -1,0 +1,98 @@
+{
+ "name": "railroad-expansion-gaps (user reference, 65 s)",
+ "checks": {
+  "Shot length (median)": 2.1667,
+  "Shots per minute": 24.84342508020439,
+  "Dissolves among transitions": 92.3076923076923,
+  "Dissolve length (median)": 0.25,
+  "Camera moving (share of time)": 98.26148609179415,
+  "Camera speed (median per shot)": 40.555,
+  "Zoom / push-in rate (median per shot)": 16.747,
+  "Brightness (mean luma)": 120.05,
+  "Shadows (5th percentile luma)": 37.923,
+  "Highlights (95th percentile luma)": 211.56,
+  "Contrast (p95 - p05)": 164.97,
+  "Saturation": 0.46885,
+  "Colourfulness": 80.833,
+  "Green / magenta tint (G - (R+B)/2)": -18.584999999999994,
+  "Warm / cool balance (R - B)": 30.230999999999995,
+  "Reds, oranges and yellows (hue 330-60 deg)": 60.97208356350657,
+  "Yellow-greens and greens (hue 60-180 deg)": 0.9177851126645203,
+  "Cyans and blues (hue 180-270 deg)": 29.514054679649355,
+  "Fine detail (edge density)": 12.229,
+  "Sharpness (Laplacian variance)": 1177.9,
+  "Light change inside a shot (luma IQR)": 10.359,
+  "New pictures per second": 25.318823955195956,
+  "Loudness (integrated)": -14.0,
+  "Loudness range": 3.2
+ },
+ "shot_time_share_by_length": {
+  "under_1s": 0.07412235233497526,
+  "1_to_2_5s": 0.19552542310499874,
+  "2_5_to_5s": 0.5015979536378748,
+  "over_5s": 0.22875427092215112
+ },
+ "shot_count_by_length": {
+  "under_1s": 9,
+  "1_to_2_5s": 7,
+  "2_5_to_5s": 9,
+  "over_5s": 2
+ },
+ "arc10": {
+  "luma": [
+   99.01019230769231,
+   104.0309617834395,
+   120.78518589743591,
+   114.64752866242038,
+   77.74946153846155,
+   120.37932484076435,
+   129.37455128205127,
+   111.46697452229296,
+   128.7107051282051,
+   143.1228662420382
+  ],
+  "saturation": [
+   0.5464698717948717,
+   0.5442990445859872,
+   0.42482358974358975,
+   0.4349117834394905,
+   0.5719073076923077,
+   0.47731904458598723,
+   0.5629889743589744,
+   0.44008535031847135,
+   0.459075064102564,
+   0.38444541401273885
+  ],
+  "camera_speed": [
+   8.898923436836167,
+   8.692985977211743,
+   45.5163557188792,
+   10.411001511862343,
+   4.680617433675332,
+   16.782148446158494,
+   2.8060167924597255,
+   6.3298687658513115,
+   9.94434082933525,
+   15.445883942332339
+  ]
+ },
+ "caption_band_pct": [
+  67.3,
+  74.0
+ ],
+ "held_share_no_change": 0.1437,
+ "open_edge_speed": 27.49,
+ "end_edge_speed": 95.03,
+ "fades": [],
+ "duration_s": 65.208,
+ "n_shots": 27,
+ "detail": {
+  "texture_blocks": 0.4209471766848816,
+  "palette": 344.5,
+  "specular": 0.01764622854561879,
+  "outline_ink": 0.027379742547425475,
+  "fg_bg_sharp": 4.1793114145038786,
+  "micro_objects": 215.5,
+  "frames_sampled": 196
+ }
+}

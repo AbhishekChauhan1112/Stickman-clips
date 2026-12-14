@@ -1,0 +1,6 @@
+numpy
+pandas
+scipy
+pillow
+# optional, only to transcribe narration for the script checks:
+# openai-whisper
